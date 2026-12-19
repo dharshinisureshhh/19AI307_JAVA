@@ -11,15 +11,12 @@ To create a java program to read input and print length of the string in java.
 4.	Print "The size of the String is " + `str.length()`
 5.	End
 
-
-
-
 ## PROGRAM:
  ```
 /*
 Program to implement a String and its Operations using Java
-Developed by: Rohit GP 
-RegisterNumber:  212224220082
+Developed by: DHARSHINI S N
+RegisterNumber:  212224230062
 */
 ```
 
@@ -45,8 +42,5 @@ public class Main {
 
 <img width="883" height="291" alt="Screenshot 2025-10-09 205825" src="https://github.com/user-attachments/assets/9ef1f684-aac9-4e29-a3f0-d80e72e32f99" />
 
-
-
 ## RESULT:
 Thus the java Program to read input and print length of the string in java was executed successfully.
-
