@@ -15,14 +15,12 @@ b.	Create an object of ArrayOperation and call findMax() by passing the ArrayDat
 5.	Display the largest number.
 6.	End the program.
 
-
-
 ## PROGRAM:
  ```
 /*
 Program to implement a HAS-A RelationShip
-Developed by: Rohit GP 
-RegisterNumber:  212224220082 
+Developed by: DHARSHINI S N
+RegisterNumber:  212224230062
 */
 ```
 
@@ -77,8 +75,5 @@ public class ArrayProgram {
 
 ![image](https://github.com/user-attachments/assets/7c18ff67-c7e8-4e8f-8ea6-36738cac64e9)
 
-
-
 ## RESULT:
 Thus the java program to Find the Largest or Max Number in Array using has - a relationship was executed successfully. 
-
